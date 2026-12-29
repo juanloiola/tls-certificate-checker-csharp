@@ -1,5 +1,7 @@
 # TLS Certificate Checker (C#)
 
+[![CI](https://github.com/juanloiola/tls-certificate-checker-csharp/actions/workflows/ci.yml/badge.svg)](https://github.com/juanloiola/tls-certificate-checker-csharp/actions/workflows/ci.yml)
+
 > Projeto de estudo de redes/cibersegurança defensiva, construído para
 > praticar TLS e C#/.NET. Não é uma ferramenta profissional de monitoramento.
 
