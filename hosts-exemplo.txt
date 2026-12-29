@@ -1,0 +1,4 @@
+# Um host por linha; porta é opcional (padrão 443)
+github.com
+www.google.com
+expired.badssl.com
